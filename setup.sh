@@ -7,7 +7,7 @@ install_googlechrome() {
 
 install_git() {
     apt install -y git
-    git config --global user.name "nobodyme"
+    git config --global user.name "thatnaveenguy"
     git config --global user.email "naveenkumarspa@gmail.com"
 }
 
